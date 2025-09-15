@@ -1,0 +1,29 @@
+name: Python CI
+
+on:
+  push:
+    branches: [ "**" ]
+  pull_request:
+
+jobs:
+  run-script:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Run main.py with sample input
+        run: |
+          python --version
+          python main.py << 'EOF'
+          Alice
+          30
+          5
+          2
+          EOF
+
