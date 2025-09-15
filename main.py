@@ -21,3 +21,15 @@ print("the sum is", sum)
 diff = num1 - num2
 print("the difference is", diff)
 prod = num1 * num2
+print("the product is", prod)
+if num2 != 0:
+    quot = num1 / num2
+    print("the quotient is", quot)
+    floor_quot = num1 // num2
+    print("the floor quotient is", floor_quot)
+    rem = num1 % num2
+    print("the remainder is", rem)
+else:
+    print("division by zero is not allowed")
+power = num1 ** num2
+print("the power is", power)
